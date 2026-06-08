@@ -1,7 +1,6 @@
-# 🛡️ Sentinel - Pune Rental Scam Radar
+# Rental Scam Radar
 
-Sentinel is a production-ready, full-stack application designed to intercept, analyze, and flag fraudulent rental listings across Pune's digital real estate landscape. By combining an asynchronous web scraping engine, a machine learning price prediction model, and a heuristics-based anomaly detection pipeline, Sentinel provides a premium glassmorphic dashboard for identifying potential rental scams.
-
+Rental Scam Radar is a production-ready, full-stack application designed to intercept, analyze, and flag fraudulent rental listings across Pune's digital real estate landscape. By combining an asynchronous web scraping engine, a machine learning price prediction model and a heuristics-based anomaly detection pipeline.
 ---
 
 ## 🏗️ System Architecture
